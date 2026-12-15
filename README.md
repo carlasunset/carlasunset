@@ -12,7 +12,7 @@
 
 ### About me
 
-I'm an Analytics Engineer trainee focused on building reliable, well-structured, and analytics-ready data products using modern data platforms.
+I'm an Analytics Engineer focused on building reliable, well-structured, and analytics-ready data products using modern data platforms.
 
 I work with **SQL, dbt, Databricks, Python, and dimensional modeling**, applying concepts such as ELT, data quality, documentation, lineage, testing, and Analytics Engineering best practices.
 
